@@ -75,13 +75,6 @@
 
 ## 💼 Professional Experience
 
-### Software Development Engineer @ MergeMind
-**May 2026 – August 2026**
-
-- Built an AI-powered GitHub PR review platform from scratch, engineering a scalable backend and Python/LangGraph agentic workflows to analyze and review complex GitHub repositories.
-- Engineered a Go-based microservices ecosystem, accelerating data retrieval by **40% using Redis caching**.
-- Implemented decoupled asynchronous queue processing to ensure reliable execution of resource-intensive operations.
-
 ### Full Stack Engineer @ Streebo
 **August 2026 – October 2026**
 
