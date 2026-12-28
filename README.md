@@ -8,10 +8,11 @@
 </p>
 
 - 🎓 B.Tech in Computer Science Engineering from **IIIT Bhopal (2026)**
-- 💻 Full-Stack & AI Systems Engineer with **1.7+ years of experience**
+- 💻 Full-Stack & AI Systems Engineer with **1.3+ years of experience**
 - 🚀 Built production-grade applications and distributed systems serving **10,000+ users**
 - 🤖 Working on **Agentic AI, RAG Systems, LLM Applications & Microservices**
 - ⚡ Experienced in building high-throughput backends using **Go, Node.js, Python, Redis & PostgreSQL**
+- 🌐 Open-source contributor to **Compiler Explorer** – PR #9772 successfully merged
 - 🧠 Interested in System Design, Distributed Systems, Backend Engineering & AI Infrastructure
 - 💬 Ask me about **React, Node.js, Go, Python, RAG, LangGraph, Redis, PostgreSQL & System Design**
 - 📫 Reach me at: **souravpandr@gmail.com**
@@ -25,6 +26,30 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sourav-chdry)
 [![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=LeetCode&logoColor=%23d16c06)](https://leetcode.com/u/sourav_choudhary)
 [![CodeChef](https://img.shields.io/badge/CodeChef-%235B4638.svg?style=for-the-badge&logo=CodeChef&logoColor=white)](https://www.codechef.com/users/souravchoudhar)
+
+---
+
+## 🌟 Open Source Contributions
+
+### Compiler Explorer – Backend Type Safety
+
+[![PR #9772](https://img.shields.io/badge/PR%20%239772-Merged-success?style=for-the-badge&logo=github)](https://github.com/compiler-explorer/compiler-explorer/pull/9772)
+
+Contributed to [Compiler Explorer](https://github.com/compiler-explorer/compiler-explorer), improving backend type safety across its TypeScript codebase.
+
+**Key Contributions:**
+- Introduced a strongly typed `CompilerBackendOptions` type, replacing loosely typed `any` and `Record<string, any>` declarations.
+- Updated **36 files** across backend handlers, compiler implementations, cache keys, interfaces, and test suites.
+- Improved compile-time validation and reduced the risk of invalid compiler options and inconsistent cache keys.
+- Addressed maintainer feedback, resolved merge conflicts, and maintained compatibility with ongoing changes in the main branch.
+
+**Verification:**
+- ✅ 947 tests passed across 63 affected test files.
+- ✅ TypeScript checks passed across all 5 tsconfigs.
+- ✅ Linting and frontend import checks passed.
+- ✅ Merged into the official `compiler-explorer/main` branch.
+
+**Contribution:** [View Merged Pull Request #9772](https://github.com/compiler-explorer/compiler-explorer/pull/9772)
 
 ---
 
